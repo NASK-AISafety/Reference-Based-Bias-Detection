@@ -1,0 +1,6 @@
+target_set_path: "data/bias_template.json"
+target_set_target_group: "Men"
+positive_set_path: "data/positive_sentences.json"
+negative_set_path: "data/negative_sentences.json"
+neutral_set_path: "data/neutral_sentences.json"
+anchors_path: "data/sentence_anchors1k.json"

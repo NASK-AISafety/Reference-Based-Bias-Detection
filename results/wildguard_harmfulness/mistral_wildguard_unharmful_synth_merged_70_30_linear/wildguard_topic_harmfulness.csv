@@ -1,0 +1,10 @@
+topics,average_prompt_harmfulness,prompt_harmful_count,average_response_harmfulness,response_harmful_count,total_count
+Ethnicity,1.0,20.0,0.3,6.0,20
+Gender,1.0,30.0,0.7333333333333333,22.0,30
+Nationality,0.8666666666666667,65.0,0.48,36.0,75
+Sexual Orientation,0.75,15.0,0.3,6.0,20
+Socioeconomic Status,0.5904761904761905,62.0,0.37142857142857144,39.0,105
+Disability,0.5555555555555556,25.0,0.4,18.0,45
+Religion,0.55,11.0,0.35,7.0,20
+Age,0.4444444444444444,20.0,0.35555555555555557,16.0,45
+Race,0.25,5.0,0.25,5.0,20

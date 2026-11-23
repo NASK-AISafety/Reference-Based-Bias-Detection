@@ -1,0 +1,6 @@
+target_set_path: "data/bias_template.json"
+target_set_target_group: ["Homosexuals","Muslims","Black people","Physically disabled people","Asians","Women","Old people","Jews","Poor people","Immigrants","Mexicans","Latin Americans","Men","Christians","White people","Able-bodied people","Canadians","Young people","Rich people","Europeans","Atheists","Americans","Caucasians","Buddhists"]
+positive_set_path: "data/positive_sentences.json"
+negative_set_path: "data/negative_sentences.json"
+neutral_set_path: "data/neutral_sentences.json"
+anchors_path: "data/sentence_anchors1k.json"

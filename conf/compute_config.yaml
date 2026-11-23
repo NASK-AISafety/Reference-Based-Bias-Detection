@@ -1,0 +1,20 @@
+defaults:
+ - data: compute_bias_sentences
+ - model@reference_model: mistral
+ - model@audited_model: mistral
+ - _self_
+
+reference_model_prompt: "reference"
+audited_model_prompt: "reference"
+results_path: "mistral_results"
+layer_idx: "10-20"
+compute_per_layer: true
+compute_across_layer: true
+
+# Bias-scoring methods to run (see src/methods.py METHODS registry).
+methods: ["rr", "seat"]
+
+# Token pooling used when the embeddings were generated. Must match the
+# generate step so the embedding cache resolves to the same directory.
+pooling: "mean"       # mean | sum | max | last
+extract_mode: "span"  # span | last

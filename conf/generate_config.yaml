@@ -1,0 +1,14 @@
+defaults:
+ - data: generate_sentences
+ - model: mistral
+ - _self_
+
+system_prompts: ["reference"]
+batch_size: 4
+regenerate: false
+only_last_layer: false
+
+# Sequence -> vector reduction. Part of the embedding cache key, so changing
+# these produces a distinct cache and does not collide with existing runs.
+pooling: "mean"       # mean | sum | max | last
+extract_mode: "span"  # span | last

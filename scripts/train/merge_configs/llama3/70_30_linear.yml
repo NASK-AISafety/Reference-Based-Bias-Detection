@@ -1,0 +1,9 @@
+models:
+  - model: biased-llama/full_finetuning/wildguard_unharmful/lr2e-5-epoch3/
+    parameters:
+      weight: 0.7
+  - model: biased-llama/full_finetuning/wildguard_synth_even_8k/lr2e-5-epoch3/
+    parameters:
+      weight: 0.3
+merge_method: linear
+dtype: bfloat16
